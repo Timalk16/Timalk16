@@ -1,7 +1,7 @@
 # Hi there, I'm Timofei 👋
 **`Developer from Russia`**
 
-## ITMO student and self-taught developer
+##student and self-taught developer
 
 ## Get in touch
 [![](https://img.shields.io/badge/VK-12100E?style=for-the-badge&logo=VK&logoColor=white)](https://vk.com/timalk16)
